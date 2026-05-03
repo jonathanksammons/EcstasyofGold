@@ -1,0 +1,192 @@
+{
+  "metadata": {
+    "version": "2026-05-03-static-mvp",
+    "updated": "2026-05-03",
+    "source": "Bundled approximate gold-producing district centers derived from USGS principal gold district references and USGS MRDS context",
+    "source_url": "https://www.usgs.gov/maps/gold-united-states-exclusive-alaska-and-hawaii",
+    "reference_url": "https://pubs.usgs.gov/publication/pp610",
+    "note": "Low-yellow circles are permanent bundled app highlights. They are approximate district/area centers for visual context, not legal boundaries, claim boundaries, exact geologic polygons, or live USGS data."
+  },
+  "districts": [
+    {
+      "name": "Mother Lode Belt",
+      "state": "CA",
+      "lat": 38.05,
+      "lng": -120.63,
+      "radius_meters": 85000,
+      "intensity": 0.72,
+      "record_count": 35,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Grass Valley-Nevada City",
+      "state": "CA",
+      "lat": 39.224,
+      "lng": -121.061,
+      "radius_meters": 28000,
+      "intensity": 0.8,
+      "record_count": 28,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Alleghany-Downieville",
+      "state": "CA",
+      "lat": 39.56,
+      "lng": -120.82,
+      "radius_meters": 32000,
+      "intensity": 0.58,
+      "record_count": 16,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Bodie",
+      "state": "CA",
+      "lat": 38.212,
+      "lng": -119.012,
+      "radius_meters": 18000,
+      "intensity": 0.42,
+      "record_count": 9,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Randsburg-Rand District",
+      "state": "CA",
+      "lat": 35.368,
+      "lng": -117.658,
+      "radius_meters": 24000,
+      "intensity": 0.48,
+      "record_count": 11,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Oatman",
+      "state": "AZ",
+      "lat": 35.027,
+      "lng": -114.383,
+      "radius_meters": 26000,
+      "intensity": 0.6,
+      "record_count": 18,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Bradshaw Mountains-Crown King",
+      "state": "AZ",
+      "lat": 34.205,
+      "lng": -112.36,
+      "radius_meters": 42000,
+      "intensity": 0.56,
+      "record_count": 18,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Wickenburg-Vulture",
+      "state": "AZ",
+      "lat": 33.86,
+      "lng": -112.82,
+      "radius_meters": 34000,
+      "intensity": 0.48,
+      "record_count": 12,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Cripple Creek",
+      "state": "CO",
+      "lat": 38.747,
+      "lng": -105.178,
+      "radius_meters": 26000,
+      "intensity": 0.86,
+      "record_count": 34,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Central City-Idaho Springs",
+      "state": "CO",
+      "lat": 39.746,
+      "lng": -105.515,
+      "radius_meters": 32000,
+      "intensity": 0.62,
+      "record_count": 19,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Lead-Deadwood Homestake",
+      "state": "SD",
+      "lat": 44.352,
+      "lng": -103.765,
+      "radius_meters": 30000,
+      "intensity": 0.82,
+      "record_count": 31,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Carlin Trend",
+      "state": "NV",
+      "lat": 40.82,
+      "lng": -116.05,
+      "radius_meters": 76000,
+      "intensity": 0.9,
+      "record_count": 40,
+      "source": "USGS MRDS and principal district context"
+    },
+    {
+      "name": "Comstock-Virginia City",
+      "state": "NV",
+      "lat": 39.31,
+      "lng": -119.65,
+      "radius_meters": 28000,
+      "intensity": 0.64,
+      "record_count": 20,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Tonopah-Goldfield",
+      "state": "NV",
+      "lat": 37.71,
+      "lng": -117.23,
+      "radius_meters": 62000,
+      "intensity": 0.66,
+      "record_count": 22,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Battle Mountain-Eureka Trend",
+      "state": "NV",
+      "lat": 40.0,
+      "lng": -116.58,
+      "radius_meters": 82000,
+      "intensity": 0.72,
+      "record_count": 27,
+      "source": "USGS MRDS and principal district context"
+    },
+    {
+      "name": "Jarbidge",
+      "state": "NV",
+      "lat": 41.875,
+      "lng": -115.43,
+      "radius_meters": 26000,
+      "intensity": 0.42,
+      "record_count": 8,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Boise Basin",
+      "state": "ID",
+      "lat": 43.91,
+      "lng": -115.95,
+      "radius_meters": 38000,
+      "intensity": 0.58,
+      "record_count": 15,
+      "source": "USGS principal gold district reference"
+    },
+    {
+      "name": "Dahlonega-Lumpkin County",
+      "state": "GA",
+      "lat": 34.53,
+      "lng": -83.98,
+      "radius_meters": 32000,
+      "intensity": 0.4,
+      "record_count": 7,
+      "source": "USGS principal gold district reference"
+    }
+  ]
+}

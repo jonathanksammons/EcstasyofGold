@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "AI Geospatial Analyzer",
+  "version": "0.1.0",
+  "description": "Overlay AI-driven location analysis on Google Maps.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "http://127.0.0.1:8000/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.google.com/maps/*",
+        "https://maps.google.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "AI Geospatial Analyzer",
+    "default_popup": "popup.html"
+  }
+}
