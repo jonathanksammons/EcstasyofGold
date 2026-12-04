@@ -11,3 +11,4 @@ backend/.venv/
 backend/.venv-wsl/
 backend/.backend.pid
 backend/backend.log
+backend/backend.err.log

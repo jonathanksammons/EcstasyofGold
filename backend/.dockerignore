@@ -1,0 +1,11 @@
+.env
+.venv
+.venv-wsl
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.mypy_cache
+backend.log
+backend.err.log
+.backend.pid
